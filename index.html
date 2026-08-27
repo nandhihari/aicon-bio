@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nandhitha Gurunath Hari — Moderator, AICON 2026 | Urban Turban Creatives</title>
+<meta name="description" content="Moderator at AICON 2026. Founder of Urban Turban Creatives and Urban Turban Academy — building AI systems for SMEs and teaching non-technical Singapore to do the same.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#021e2f;
+    --navy:#03334e;
+    --navy-mid:#04466a;
+    --coral:#ed6e57;
+    --coral-dark:#c85843;
+    --parchment:#f5f2ec;
+    --uta-parchment:#ede0cc;
+    --brass:#b8966a;
+    --jade:#7ee7c1;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--navy-deep);
+    color:var(--parchment);
+    font-family:'Barlow',sans-serif;
+    font-size:16px; line-height:1.68;
+    overflow-x:hidden;
+  }
+
+  /* starfield */
+  .stars{
+    position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.6;
+    background-image:
+      radial-gradient(1.7px 1.7px at 8% 12%, rgba(237,110,87,.55) 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 23% 38%, rgba(245,242,236,.3) 50%, transparent 51%),
+      radial-gradient(1.8px 1.8px at 35% 8%, rgba(237,110,87,.4) 50%, transparent 51%),
+      radial-gradient(1.3px 1.3px at 49% 56%, rgba(245,242,236,.26) 50%, transparent 51%),
+      radial-gradient(1.6px 1.6px at 62% 22%, rgba(237,110,87,.45) 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 74% 69%, rgba(245,242,236,.3) 50%, transparent 51%),
+      radial-gradient(1.7px 1.7px at 86% 30%, rgba(237,110,87,.4) 50%, transparent 51%),
+      radial-gradient(1.3px 1.3px at 92% 79%, rgba(245,242,236,.25) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 15% 83%, rgba(237,110,87,.35) 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 56% 91%, rgba(126,231,193,.24) 50%, transparent 51%),
+      radial-gradient(1.6px 1.6px at 41% 69%, rgba(237,110,87,.3) 50%, transparent 51%),
+      radial-gradient(1.3px 1.3px at 79% 10%, rgba(245,242,236,.25) 50%, transparent 51%);
+    background-repeat:no-repeat;
+  }
+
+  /* scroll progress thread */
+  .thread{
+    position:fixed; top:0; left:0; width:3px; height:100vh; z-index:60;
+    background:linear-gradient(180deg, var(--coral) 0%, var(--coral) 55%, var(--jade) 100%);
+    transform-origin:top; transform:scaleY(0);
+    transition:transform .12s linear;
+  }
+
+  .wrap{max-width:1000px; margin:0 auto; padding:0 40px; position:relative; z-index:1;}
+  @media (max-width:720px){ .wrap{padding:0 24px;} }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(2,30,47,.82);
+    border-bottom:1px solid rgba(245,242,236,.1);
+  }
+  .navin{
+    max-width:1000px; margin:0 auto; padding:14px 40px;
+    display:flex; justify-content:space-between; align-items:center; gap:20px;
+  }
+  .navin img{width:104px; height:auto; display:block;}
+  .navlinks{display:flex; gap:26px;}
+  .navlinks a{
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.14em; font-size:12px; font-weight:600;
+    color:rgba(245,242,236,.62); text-decoration:none; transition:color .2s;
+  }
+  .navlinks a:hover{color:var(--coral);}
+  @media (max-width:760px){ .navlinks{display:none;} .navin{padding:12px 24px;} }
+
+  /* ---------- HERO ---------- */
+  header{padding:96px 0 76px;}
+  .badge{
+    display:inline-flex; align-items:center; gap:9px;
+    border:1px solid rgba(237,110,87,.42);
+    background:rgba(237,110,87,.09);
+    border-radius:999px; padding:7px 16px; margin-bottom:26px;
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.18em; font-size:11.5px; font-weight:600; color:var(--coral);
+  }
+  .badge i{
+    width:7px; height:7px; border-radius:50%; background:var(--coral);
+    animation:pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse{0%,100%{opacity:1; transform:scale(1);} 50%{opacity:.45; transform:scale(.8);}}
+
+  h1{
+    font-family:'Barlow Condensed',sans-serif; font-weight:700;
+    text-transform:uppercase; line-height:.9;
+    font-size:clamp(50px,9vw,104px); letter-spacing:-.015em;
+    margin-bottom:22px;
+  }
+  h1 em{font-style:normal; color:var(--coral);}
+  .deck{
+    font-family:'Cormorant Garamond',serif; font-weight:300; font-style:italic;
+    font-size:clamp(21px,2.9vw,31px); line-height:1.34;
+    color:var(--uta-parchment); max-width:720px; margin-bottom:34px;
+  }
+  .meta{
+    display:flex; flex-wrap:wrap; gap:10px 26px;
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.1em; font-size:12.5px; color:rgba(245,242,236,.55);
+  }
+  .meta span{display:flex; align-items:center; gap:8px;}
+  .meta i{width:5px; height:5px; border-radius:50%; background:var(--brass); display:inline-block;}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:64px 0; border-top:1px solid rgba(245,242,236,.11);}
+  .row{display:flex; gap:56px;}
+  @media (max-width:820px){ .row{flex-direction:column; gap:18px;} }
+  .gutter{width:170px; flex-shrink:0;}
+  .gutter .num{
+    font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+    font-size:34px; color:rgba(245,242,236,.26); line-height:1; display:block; margin-bottom:7px;
+  }
+  .gutter .lbl{
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.18em; font-size:12.5px; font-weight:600; color:var(--brass);
+    line-height:1.5;
+  }
+  .body{flex:1; max-width:660px;}
+  .body p{color:rgba(245,242,236,.85);}
+  .body p + p{margin-top:15px;}
+  .body strong{color:var(--parchment); font-weight:600;}
+  .body a{color:var(--coral); text-decoration:none; border-bottom:1px solid rgba(237,110,87,.4); transition:border-color .2s;}
+  .body a:hover{border-bottom-color:var(--coral);}
+
+  /* pull quote */
+  .pull{
+    border-left:2px solid var(--coral); padding:6px 0 6px 26px; margin:8px 0;
+    font-family:'Cormorant Garamond',serif; font-weight:300; font-style:italic;
+    font-size:clamp(20px,2.5vw,27px); line-height:1.4; color:var(--uta-parchment);
+    max-width:760px;
+  }
+  .pull b{font-style:normal; font-weight:500; color:var(--parchment);}
+
+  /* credential cards */
+  .cards{display:flex; flex-direction:column; gap:2px;}
+  .card{
+    display:flex; gap:15px; align-items:flex-start;
+    padding:17px 18px; border-radius:4px;
+    background:rgba(245,242,236,.028);
+    border:1px solid transparent;
+    transition:background .22s, border-color .22s, transform .22s;
+  }
+  .card:hover{background:rgba(245,242,236,.06); border-color:rgba(237,110,87,.28); transform:translateX(4px);}
+  .card svg{flex-shrink:0; width:19px; height:19px; margin-top:3px;}
+  .card p{font-size:15.3px; color:rgba(245,242,236,.84);}
+  .card.jade:hover{border-color:rgba(126,231,193,.32);}
+  .card.jade a{color:var(--jade); border-bottom-color:rgba(126,231,193,.4);}
+  .card.jade a:hover{border-bottom-color:var(--jade);}
+
+  .srcbtn{
+    display:inline-flex; align-items:center; gap:8px; margin-top:18px;
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.12em; font-size:12.5px; font-weight:600;
+    text-decoration:none; padding:9px 17px; border-radius:999px;
+    border:1px solid rgba(237,110,87,.4); color:var(--coral);
+    transition:background .2s, border-color .2s;
+  }
+  .srcbtn:hover{background:rgba(237,110,87,.12); border-color:var(--coral);}
+  .srcbtn.jade{border-color:rgba(126,231,193,.4); color:var(--jade);}
+  .srcbtn.jade:hover{background:rgba(126,231,193,.1); border-color:var(--jade);}
+  .srcbtn svg{width:13px; height:13px;}
+
+  /* stats */
+  /* hero portrait */
+  .herogrid{display:flex; gap:56px; align-items:center;}
+  .herotext{flex:1; min-width:0;}
+  .portrait{
+    position:relative; flex-shrink:0; width:300px;
+  }
+  .portrait::after{
+    content:''; position:absolute; inset:0;
+    border:1px solid rgba(237,110,87,.55); border-radius:5px;
+    transform:translate(13px,13px); z-index:0;
+    transition:transform .35s cubic-bezier(.22,.61,.36,1);
+  }
+  .portrait:hover::after{transform:translate(7px,7px);}
+  .portrait img{
+    position:relative; z-index:1;
+    width:100%; height:auto; display:block; border-radius:5px;
+    filter:saturate(.92) contrast(1.02);
+  }
+  @media (max-width:900px){
+    .herogrid{flex-direction:column-reverse; align-items:flex-start; gap:34px;}
+    .portrait{width:210px;}
+  }
+
+  /* kopi kaki live embed */
+  .demo{
+    display:flex; gap:40px; align-items:center; flex-wrap:wrap;
+  }
+  .demoframe{
+    flex-shrink:0; width:330px; height:600px;
+    border:1px solid rgba(245,242,236,.18); border-radius:14px;
+    overflow:hidden; background:#1a1512;
+    box-shadow:0 22px 60px rgba(0,0,0,.5);
+    position:relative;
+  }
+  .demoframe iframe{width:100%; height:100%; border:0; display:block;}
+  .kkload{
+    width:100%; height:100%; border:0; cursor:pointer;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+    background:linear-gradient(165deg,#241d18 0%,#1a1512 100%);
+    font-family:inherit; padding:30px; text-align:center;
+    transition:background .25s;
+  }
+  .kkload:hover{background:linear-gradient(165deg,#2c231d 0%,#201a16 100%);}
+  .kkload svg{width:46px; height:46px;}
+  .kkname{
+    font-family:'Cormorant Garamond',serif; font-size:31px; color:var(--parchment); font-weight:500;
+  }
+  .kkcta{
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.16em; font-size:11.5px; font-weight:600; color:var(--jade);
+    border:1px solid rgba(126,231,193,.4); border-radius:999px; padding:8px 17px;
+  }
+  .kkload:hover .kkcta{background:rgba(126,231,193,.1);}
+  .demoside{flex:1; min-width:250px;}
+  @media (max-width:760px){
+    .demoframe{width:100%; max-width:330px; height:520px;}
+  }
+  .demolabel{
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.18em; font-size:11.5px; font-weight:600; color:var(--jade);
+    display:flex; align-items:center; gap:8px; margin-bottom:12px;
+  }
+  .demolabel i{width:6px;height:6px;border-radius:50%;background:var(--jade);animation:pulse 2.4s ease-in-out infinite;}
+
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid rgba(245,242,236,.18); border-bottom:1px solid rgba(245,242,236,.18);}
+  @media (max-width:660px){ .stats{grid-template-columns:repeat(2,1fr);} }
+  .stat{padding:24px 12px; text-align:center; border-right:1px solid rgba(245,242,236,.11);}
+  .stat:last-child{border-right:none;}
+  @media (max-width:660px){ .stat:nth-child(2){border-right:none;} }
+  .stat .n{font-family:'Cormorant Garamond',serif; font-weight:300; font-size:44px; color:var(--jade); line-height:1;}
+  .stat .l{font-family:'Barlow Condensed',sans-serif; text-transform:uppercase; letter-spacing:.13em; font-size:11.5px; color:rgba(245,242,236,.56); margin-top:9px;}
+  .statnote{font-size:14.5px; color:rgba(245,242,236,.55); font-style:italic; margin-top:16px;}
+
+  /* panel detail box */
+  .panelbox{
+    border:1px solid rgba(126,231,193,.26); border-radius:5px;
+    background:rgba(126,231,193,.045); padding:26px 28px;
+  }
+  .panelbox h3{
+    font-family:'Cormorant Garamond',serif; font-weight:500; font-size:25px;
+    color:var(--parchment); margin-bottom:16px; line-height:1.28;
+  }
+  .pdetail{display:flex; flex-wrap:wrap; gap:11px 32px;}
+  .pdetail div{display:flex; align-items:center; gap:9px; font-size:14.5px; color:rgba(245,242,236,.8);}
+  .pdetail svg{width:15px; height:15px; flex-shrink:0;}
+
+  /* footer */
+  footer{padding:66px 0 84px; border-top:1px solid rgba(245,242,236,.14);}
+  .fgrid{display:flex; flex-wrap:wrap; justify-content:space-between; gap:34px; align-items:flex-end;}
+  .fcta{
+    font-family:'Barlow Condensed',sans-serif; text-transform:uppercase;
+    letter-spacing:.16em; font-size:13px; font-weight:600; color:var(--coral);
+    display:block; margin-bottom:9px;
+  }
+  .fgrid a{color:var(--parchment); text-decoration:none; font-size:16px;}
+  .fgrid a:hover{color:var(--coral);}
+  .fmeta{font-size:14px; color:rgba(245,242,236,.52); line-height:1.7;}
+
+  /* reveal */
+  .rv{opacity:0; transform:translateY(20px); transition:opacity .75s cubic-bezier(.22,.61,.36,1), transform .75s cubic-bezier(.22,.61,.36,1);}
+  .rv.on{opacity:1; transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    .rv{opacity:1; transform:none; transition:none;}
+    .badge i{animation:none;}
+    html{scroll-behavior:auto;}
+  }
+  ::selection{background:var(--coral); color:var(--navy-deep);}
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="thread" id="thread"></div>
+
+<!-- logo defined once, reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="utc" viewBox="0 0 949.16 471.25">
+<style>.c1{fill:#f5f2ec}.c2{fill:#04466a}.c3{fill:#ed6e57}.c4{fill:none;stroke:#ed6e57;stroke-miterlimit:10;stroke-width:4px}</style>
+<path class="c1" d="M211.35,0v99.13c0,43.39-32.53,66.91-64.38,66.91-30.03,0-59.38-21.24-59.38-66.91V.01h20.93v99.12c0,39.05,24.12,58.01,48.69,58.01s50.51-19.87,50.51-58.01V0h3.64Z"/>
+<path class="c1" d="M356.51,44.77c0,6.78-5.02,32.95-28.68,35.29-12.45,1.23-13.78.17-25.64.17,21.74-3.29,32.7-19.42,32.7-35.92,0-19.64-15.92-40.19-48.23-40.65l-17.06.23v155.98h-20.93V.01h43.45c45.05,0,64.39,22.61,64.39,44.76Z"/>
+<path class="c1" d="M384.72,159.87c-5.69,1.6-10.92,2.51-15.47,2.51-13.09,0-25.33-6.63-32.71-17.4-8.45-12.31-10.27-27.6-18.68-40.11-8-11.9-19.04-16.74-32.62-20.19-8.67-2.2-10.3-3.11-15.64-3.11,7.05,0,14.48.45,21.55.82,11.25.59,22.79,2.1,33.19,6.65,17.53,7.67,26.04,24.56,33.41,41.2,4.64,10.46,10.56,29.55,24.71,29.75.75.01,1.5-.03,2.25-.12Z"/>
+<path class="c1" d="M405.19,159.88v-3.65h.23V.01h50.73c40.04,0,56.65,17.58,56.65,35.86,0,15.3-11.38,31.06-30.03,37.91,29.35,3.43,44.14,23.07,44.14,42.71,0,21.7-17.97,43.39-53.92,43.39h-67.8ZM456.72,75.83c26.39,0,34.92-19.87,34.92-37.91s-12.29-34.26-36.86-34.26h-28.67v152.56h44.36c21.61,0,32.31-19.87,32.31-39.74s-10.84-37.23-32.31-39.74c-2.92-.34-10.58-.91-13.76-.91"/>
+<path class="c1" d="M545.56,159.88L626.33.01h3.87l80.77,159.86h-22.98l-9.1-17.81c-13.2-22.38-43.23-44.08-70.07-44.08-12.51,0-27.44,3.86-36.31,15.74,7.74-14.16,22.24-22.59,36.12-22.59,20.7,0,44.82,13.02,60.97,30.15l-51-98.43-49.6,98.43-19.52,38.59h-3.92Z"/>
+<path class="c1" d="M871.58,0v159.87h-3.64l-126.49-136.11v136.12h-3.64V.01h9.56l120.58,129.72V0h3.64Z"/>
+<path class="c1" d="M434.09,246.64c0,6.78-5.02,32.95-28.68,35.29-12.45,1.23-13.78.17-25.64.17,21.74-3.29,32.7-19.42,32.7-35.92,0-19.64-15.92-40.19-48.23-40.65l-17.06.23v155.98h-20.93v-159.86h43.45c45.05,0,64.39,22.61,64.39,44.76Z"/>
+<path class="c1" d="M462.3,361.74c-5.69,1.6-10.92,2.51-15.47,2.51-13.09,0-25.33-6.63-32.71-17.4-8.45-12.31-10.27-27.6-18.68-40.11-8-11.9-19.04-16.74-32.62-20.19-8.67-2.2-10.3-3.11-15.64-3.11,7.05,0,14.48.45,21.55.82,11.25.59,22.79,2.1,33.19,6.65,17.53,7.67,26.04,24.56,33.41,41.2,4.64,10.46,10.56,29.55,24.71,29.75.75.01,1.5-.03,2.25-.12Z"/>
+<path class="c1" d="M482.77,361.74v-3.65h.23v-156.21h50.73c40.04,0,56.65,17.58,56.65,35.86,0,15.3-11.38,31.06-30.03,37.91,29.35,3.43,44.14,23.07,44.14,42.71,0,21.7-17.97,43.39-53.92,43.39h-67.8ZM534.3,277.7c26.39,0,34.92-19.87,34.92-37.91s-12.29-34.26-36.86-34.26h-28.67v152.56h44.36c21.61,0,32.31-19.87,32.31-39.74s-10.84-37.23-32.31-39.74c-2.92-.34-10.58-.91-13.76-.91h0Z"/>
+<path class="c1" d="M696.26,224.37l-49.6,98.43c-5.23,10.51-7.05,18.96-7.05,25.12,0,6.85,2.27,10.96,4.32,11.65.91.23.91,1.83.91,1.83h-21.61l80.77-159.86h3.87l80.77,159.86h-22.98l-9.1-17.81-60.29-119.21Z"/>
+<path class="c1" d="M949.16,201.87v159.87h-3.64l-126.49-136.11v136.12h-3.64v-159.87h9.56l120.58,129.72v-129.72h3.64Z"/>
+<path class="c1" d="M59.61,361.74v-156.21h-4.32c-45.96,0-46.41,9.36-53.69,16.44-.23.69-1.59.69-1.59.69l6.83-20.78h126.04l6.83,20.78s-1.37,0-1.59-.69c-3.41-3.88-7.51-16.44-53.69-16.44h-4.1v156.21h-20.7Z"/>
+<path class="c1" d="M288.95,279.96v-9.98s-.01-13.85-.01-13.85v-6.12s-.03-48.32-.03-48.32h-20.59l.02,35.84v10.98l.03,52.16c0,38.42-18.53,65.79-41.3,65.79s-41.3-27.38-41.3-65.79v-94.98s.01-3.98.01-4h-20.61v98.98c0,39.11,23.34,66.01,61.9,67.05,34.11.93,61.89-27.94,61.89-67.05v-20.71Z"/>
+<path class="c1" d="M405.73,329.48c-12.04-.22-23.99-2.09-35.48-6.21-8.24-2.9-15.91-7.11-23.07-12.09-7.5-5.21-14.46-11.26-20.93-17.53v-8.43c6.63,6.65,13.48,13.04,20.93,18.6,3.01,2.24,6.12,4.35,9.35,6.29,14.17,8.7,30.45,12.66,46.94,13.3.77,2.02,1.51,4.05,2.26,6.07Z"/>
+<path class="c1" d="M567.49,286.85c-7.14,1.28-14.21,2.86-21.21,4.74-14.49,3.9-28.54,9.05-42.58,14.32-6.89,2.58-13.77,5.19-20.7,7.69-7.28,2.62-14.62,5.12-22.06,7.33-9,2.69-18.31,4.94-27.73,6.46-.88-1.9-1.78-3.78-2.71-5.65,17.99-2.7,35.31-8.27,52.5-14.52,6.91-2.5,13.8-5.12,20.7-7.71,16.42-6.15,32.9-12.1,49.89-15.93,2.25-.51,4.5-1,6.77-1.45,2.64,1.29,5.01,2.87,7.13,4.72Z"/>
+<path class="c1" d="M742.46,315.74c-22.8-12.02-47.33-20.75-72.36-26.7-1.93-.43-3.86-.84-5.8-1.23-1.18-.24-2.37-.47-3.55-.68-24.78-4.62-50.23-5.56-75.29-2.85-2.83-1.86-5.98-3.49-9.44-4.84,28.94-4.08,58.81-3.53,87.59,2.02,1.18.22,2.36.46,3.53.71,17.88,3.71,63.83,20.16,70.65,24.37l4.67,9.2Z"/>
+<path class="c2" d="M410.5,340.69c-15.56-.29-31.06-3.11-45.6-8.68-6.28-2.29-12.16-5.25-17.72-8.71-7.51-4.66-14.42-10.22-20.93-16.28v-8.27c6.47,6.38,13.32,12.33,20.93,17.42,1.31.87,2.65,1.73,4.01,2.55,17.1,10.09,36.73,15.14,56.55,15.9.85,2.05,1.75,4.08,2.76,6.07Z"/>
+<path class="c2" d="M575.91,297.91c-6.96.96-13.91,2.2-20.82,3.73-17.64,3.66-34.56,9.69-51.39,15.99-6.9,2.58-13.78,5.21-20.7,7.74-13.24,4.83-26.59,9.29-40.37,12.39-1.51.31-3.03.59-4.55.85-.86-2.03-1.64-3.96-2.4-5.7,1.93-.3,3.84-.65,5.75-1.03,14.23-3.03,27.9-7.94,41.57-12.97,1.86-.69,3.72-1.38,5.58-2.06,5.02-1.89,10.06-3.8,15.12-5.66,16.39-6.07,33.02-11.76,50.11-15.41,6.21-1.31,12.49-2.42,18.81-3.33,1.25,1.7,2.34,3.53,3.29,5.46Z"/>
+<path class="c2" d="M752.76,336.09c-3.14-1.85-25.08-14.88-48.39-23.67-16.46-6.21-35.05-11.13-45.92-13-1.2-.21-2.4-.41-3.6-.6-18.96-3.01-38.21-4.05-57.44-2.99-1.35-1.95-2.89-3.82-4.63-5.58,21.67-1.63,43.62-.83,65.03,2.71,1.19.19,2.39.4,3.58.62,11.37,2.05,28.95,6.6,43.97,12.26,21.76,8.21,40.01,17.96,41.82,19.22,0,0,5.58,11.03,5.58,11.03Z"/>
+<path class="c1" d="M268.33,242.04v6.12c-6.4-5.79-13.16-11.11-20.59-15.5-.32-.19-.65-.38-.98-.57-.03-.01-.05-.03-.08-.05-3.36-1.93-6.85-3.66-10.51-5.17-1.01-.42-2.02-.82-3.05-1.19-.01,0-.03-.01-.04-.01-.02-.01-.04-.02-.06-.03-4.07-1.48-8.3-2.64-12.6-3.39-.09-.02-.18-.03-.27-.05-.05-.01-.11-.02-.17-.03-.05-.01-.11-.02-.16-.03-.31-.05-.61-.1-.92-.15.23.02.47.04.7.05.09.01.17.02.26.02.03,0,.06.01.09.01.06,0,.12,0,.18.02.05,0,.11,0,.17.01.29.02.58.05.87.08,5.26.46,10.49,1.53,15.58,3.1,3.77,1.18,7.43,2.63,10.99,4.28,7.27,3.39,14.12,7.67,20.59,12.48Z"/>
+<path class="c2" d="M252.32,236.06c5.69,4.4,10.97,9.25,16.02,14.34v7.68c-5.69-6.87-11.47-13.66-18.08-19.54-.41-.37-.82-.74-1.24-1.1-.42-.38-.85-.75-1.28-1.1-7.9-6.72-17.03-12.15-27.32-14.09-.09-.02-.18-.03-.27-.05-.05-.01-.11-.02-.17-.03-.05-.01-.11-.02-.16-.03-.31-.05-.61-.1-.92-.15.23.02.47.04.7.05.09.01.17.02.26.02.03,0,.06.01.09.01.06,0,.12,0,.18.02.05,0,.11,0,.17.01.29.02.58.05.87.08,5.29.58,10.51,2.08,15.43,4.27,3.51,1.58,6.86,3.48,10.08,5.59.03.02.05.04.08.05.33.22.66.44.98.67,1.56,1.05,3.09,2.16,4.58,3.3Z"/>
+<path class="c3" d="M268.34,262.01v9.98c-6.72-10.05-12.81-21.8-20.6-31.45-7.41-9.17-16.35-16.44-28.84-18.55.35.03.7.05,1.05.08.06,0,.12,0,.18.02,4.67.46,8.94,1.7,12.89,3.55.02.01.04.02.06.03,0,0,.03.01.04.01,5.41,2.54,10.22,6.21,14.62,10.49.43.42.86.84,1.28,1.27,7.23,7.36,13.37,16.32,19.32,24.55v.02Z"/>
+<path class="c3" d="M418.97,352.67c-20.6.91-41.38-2.36-60.54-10.04-3.89-1.58-7.64-3.44-11.25-5.52-7.49-4.32-14.43-9.58-20.93-15.31v-8.04c5.88,5.41,12.1,10.43,18.69,14.9.74.49,1.49.97,2.24,1.43,19.75,12.24,43.53,16.69,66.54,16.7h.36s.03.04.4.06c1.44,2.1,3.07,4.05,4.85,5.82Z"/>
+<path class="c3" d="M579.64,309.64c-7.85.92-15.67,2.19-23.41,3.81-18.05,3.67-35.32,9.76-52.53,16.18-6.9,2.56-13.78,5.18-20.7,7.71-10.52,3.85-21.11,7.5-31.93,10.47-2.55.67-5.11,1.27-7.69,1.81-1.06-1.8-2.03-3.69-2.92-5.59,14.48-2.94,28.59-7.9,42.54-13.08.44-.16.88-.33,1.32-.49,6.45-2.4,12.9-4.86,19.38-7.25,16.77-6.21,33.73-12.04,51.3-15.64,7.68-1.61,15.43-2.87,23.23-3.8.6,1.9,1.07,3.86,1.41,5.87Z"/>
+<path class="c3" d="M762.28,354.82c-18.97-12.5-40.55-24.17-62.09-31.21-15.46-5.64-31.45-9.77-47.69-12.38-1.21-.2-2.42-.39-3.64-.56-15.14-2.22-30.48-3.12-45.78-2.71-.55-2.01-1.26-3.99-2.14-5.92,16.96-.59,33.99.41,50.77,2.99,1.21.18,2.41.38,3.62.58,15.98,2.67,31.71,6.79,46.94,12.33,21.01,8.54,38.38,15.1,56.09,29.21.01,0,3.93,7.67,3.93,7.67Z"/>
+<line class="c4" x1="42.86" y1="445.84" x2="147.32" y2="445.84"/>
+<line class="c4" x1="801.84" y1="445.84" x2="906.3" y2="445.84"/>
+<path class="c3" d="M217.99,455.28c1.62,2.73,3.73,4.86,6.35,6.4,2.62,1.54,5.45,2.31,8.51,2.31,2.21,0,4.24-.29,6.08-.86,1.84-.57,3.51-1.38,5.02-2.41s2.79-2.23,3.86-3.6v7.39c-1.95,1.72-4.08,2.99-6.38,3.83-2.3.83-5.16,1.25-8.58,1.25s-6.26-.58-9.07-1.75c-2.82-1.17-5.29-2.82-7.41-4.95-2.13-2.13-3.79-4.65-4.99-7.56-1.2-2.91-1.79-6.07-1.79-9.51s.6-6.6,1.79-9.51c1.2-2.9,2.86-5.42,4.99-7.56,2.13-2.13,4.6-3.78,7.41-4.95,2.81-1.17,5.84-1.75,9.07-1.75,3.41,0,6.27.42,8.58,1.25,2.3.84,4.43,2.11,6.38,3.83v7.39c-1.06-1.36-2.35-2.56-3.86-3.6-1.51-1.03-3.18-1.84-5.02-2.41-1.84-.57-3.87-.86-6.08-.86-3.06,0-5.89.77-8.51,2.31-2.62,1.54-4.73,3.66-6.35,6.37-1.62,2.71-2.43,5.87-2.43,9.47s.81,6.71,2.43,9.44Z"/>
+<path class="c3" d="M290.01,422.73v46.21h-5.65v-46.21h5.65ZM287.49,422.73h9.51c3.01,0,5.71.56,8.08,1.68,2.37,1.12,4.25,2.72,5.65,4.79,1.4,2.07,2.09,4.53,2.09,7.39s-.7,5.27-2.09,7.36c-1.4,2.09-3.28,3.7-5.65,4.82-2.37,1.12-5.06,1.68-8.08,1.68h-9.51v-4.95h9.51c1.99,0,3.76-.35,5.29-1.06,1.53-.7,2.73-1.72,3.59-3.04.86-1.32,1.3-2.93,1.3-4.82s-.43-3.5-1.3-4.82c-.86-1.32-2.06-2.33-3.59-3.04-1.53-.7-3.29-1.06-5.29-1.06h-9.51v-4.95ZM298.99,446.17l16.62,22.77h-6.98l-15.95-22.77h6.32Z"/>
+<path class="c3" d="M353.83,422.73v46.21h-5.65v-46.21h5.65ZM351.3,422.73h23.47v5.28h-23.47v-5.28ZM351.3,441.22h22.14v5.28h-22.14v-5.28ZM351.3,463.66h23.47v5.28h-23.47v-5.28Z"/>
+<path class="c3" d="M420.11,451.51l-.53,1.19-6.91,16.24h-6.32l21.6-48.52,21.6,48.52h-6.31l-6.78-15.84-.53-1.32-7.98-18.61-7.84,18.35ZM417.78,449.8h20.61l2,5.28h-24.6l1.99-5.28Z"/>
+<path class="c3" d="M472.49,422.73h29.58v5.28h-11.96v40.93h-5.65v-40.93h-11.97v-5.28Z"/>
+<path class="c3" d="M540.29,422.73v46.21h-5.65v-46.21h5.65Z"/>
+<path class="c3" d="M609.43,422.73h6.32l-21.61,48.52-21.6-48.52h6.32l15.29,35.78,15.29-35.78Z"/>
+<path class="c3" d="M653.63,422.73v46.21h-5.65v-46.21h5.65ZM651.11,422.73h23.47v5.28h-23.47v-5.28ZM651.11,441.22h22.14v5.28h-22.14v-5.28ZM651.11,463.66h23.47v5.28h-23.47v-5.28Z"/>
+<path class="c3" d="M716.22,459.83c1.17,1.41,2.49,2.51,3.96,3.3,1.46.79,3.12,1.19,4.99,1.19,2.48,0,4.48-.68,5.98-2.05,1.51-1.36,2.26-3.1,2.26-5.21s-.49-3.72-1.46-4.95c-.98-1.23-2.25-2.23-3.82-3-1.57-.77-3.25-1.46-5.02-2.08-1.15-.4-2.44-.91-3.86-1.55-1.42-.64-2.77-1.45-4.05-2.44-1.29-.99-2.34-2.21-3.16-3.66-.82-1.45-1.23-3.23-1.23-5.35,0-2.29.58-4.33,1.73-6.14,1.15-1.8,2.75-3.22,4.79-4.26,2.04-1.03,4.37-1.55,6.98-1.55s4.73.47,6.61,1.42c1.88.95,3.49,2.16,4.82,3.63,1.33,1.47,2.37,3.03,3.12,4.65l-4.85,2.77c-.58-1.14-1.31-2.27-2.19-3.37-.89-1.1-1.96-2-3.22-2.71-1.26-.7-2.8-1.06-4.62-1.06-2.53,0-4.37.61-5.52,1.82-1.15,1.21-1.73,2.56-1.73,4.06,0,1.28.33,2.45,1,3.53.66,1.08,1.78,2.09,3.36,3.04s3.71,1.88,6.42,2.8c1.24.44,2.55,1.01,3.92,1.72,1.37.7,2.65,1.6,3.82,2.67,1.17,1.08,2.14,2.38,2.89,3.9.75,1.52,1.13,3.33,1.13,5.45s-.39,3.85-1.16,5.48c-.78,1.63-1.84,3.02-3.19,4.16-1.35,1.14-2.88,2.02-4.59,2.64-1.71.62-3.49.92-5.35.92-2.53,0-4.86-.54-7.01-1.62-2.15-1.08-4.03-2.51-5.65-4.29-1.62-1.78-2.94-3.68-3.96-5.71l4.52-3.04c1.06,1.85,2.18,3.48,3.36,4.88Z"/>
+</symbol></defs></svg>
+
+<nav>
+  <div class="navin">
+    <svg viewBox="0 0 949.16 471.25" style="width:104px;height:auto;"><use href="#utc"/></svg>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#stage">Stage</a>
+      <a href="#building">Building</a>
+      <a href="#try">Try It</a>
+      <a href="#record">Record</a>
+      <a href="#panel">The Panel</a>
+      <a href="panel.html" style="color:var(--jade);">Panel Prep</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="rv">
+    <div class="herogrid">
+      <div class="herotext">
+        <div class="badge"><i></i>Moderator · AICON 2026</div>
+        <h1>Nandhitha<br>Gurunath <em>Hari</em></h1>
+        <p class="deck">A broadcast performer and live-event producer who taught herself to build with AI — now teaching Singapore's solopreneurs and small businesses to do the same.</p>
+        <div class="meta">
+          <span><i></i>Founder &amp; Creative Director, Urban Turban Creatives</span>
+          <span><i></i>Singapore</span>
+          <span><i></i>UEN 53350305A</span>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="nan.jpg" alt="Nandhitha Gurunath Hari" width="680" height="680">
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">01</span><span class="lbl">The Short<br>Version</span></div>
+      <div class="body">
+        <p>Founder &amp; Creative Director of <strong>Urban Turban Creatives</strong>, a fractional AI, web and creative consultancy, and <strong>Urban Turban Academy</strong>, its education arm. She builds AI and full-stack systems for SMEs by day, and teaches non-technical adults to build their own by weekend.</p>
+        <p>Before that: a Carnatic vocalist, <a href="https://youtu.be/H7fkAWipQLU" target="_blank" rel="noopener">Mediacorp Vasantham Star 2017 winner</a>, and Creative Producer of live stage productions. She is entirely self-taught in AI, with no computer science background — which is precisely why she can explain it to a room that doesn't have one either.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv" style="border-top:none; padding-top:0;">
+    <div class="row">
+      <div class="gutter"></div>
+      <div class="body" style="max-width:760px;">
+        <p class="pull"><b>"AI for Everyone"</b> isn't a theme she would need to prepare for. It's the premise she already works from — teaching the people most AI programmes quietly leave out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">02</span><span class="lbl">Why A<br>Moderator</span></div>
+      <div class="body">
+        <p>Moderating is a production job more than a speaking one: keeping voices balanced, cutting a tangent without bruising anyone, landing the segment on time. That is the job she has already done from the other side of the curtain — as Creative Producer running live shows, and on camera as a Mediacorp host.</p>
+        <p>The difference here is that she also knows the material cold. She can follow a panellist's answer with the second question rather than the one on the card, because she has built the thing being described.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stage" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">03</span><span class="lbl">On Stage,<br>On Camera</span></div>
+      <div class="body">
+        <div class="cards">
+          <div class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ed6e57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            <p><a href="https://youtu.be/H7fkAWipQLU" target="_blank" rel="noopener">Mediacorp Vasantham Star 2017 winner</a> — TV host and singer across multiple Vasantham productions</p>
+          </div>
+          <div class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ed6e57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <p>Headline performer — SG50 Chingay Finale alongside JJ Lin, Mediacorp National Day Concert, President's Charity Show</p>
+          </div>
+          <div class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ed6e57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+            <p><strong>Creative Producer</strong> — Pyaar Ke Pal 2025, Ishq Sufiyana 2023. Ran sponsorship packages, live show programming, LED visual cues, and trained the execution team</p>
+          </div>
+          <div class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ed6e57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <p>Nominee, Pradhana Vizha 2025 — Best Original Singer</p>
+          </div>
+        </div>
+        <a class="srcbtn" href="https://utsense.wixsite.com/mysite-1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Full stage credits &amp; press
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="building" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">04</span><span class="lbl">Building<br>AI Stacks</span></div>
+      <div class="body">
+        <div class="cards">
+          <div class="card jade">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <p>Full-stack AI and web builds for SMEs and solopreneurs through UTC</p>
+          </div>
+          <div class="card jade">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <p>Runs <strong>UTA OneSuite</strong> — a two-day in-person AI bootcamp for solopreneurs, freelancers and small business owners</p>
+          </div>
+          <div class="card jade">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <p>Teaches complete beginners to build working tools using plain prompting — no code, no terminal</p>
+          </div>
+          <div class="card jade">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            <p><a href="https://kopikaki.vercel.app" target="_blank" rel="noopener"><strong>Kopi Kaki</strong></a> — a live web app that decodes Singapore's kopi-order lingo. Built and shipped solo, end to end; AI made local, playful and genuinely useful</p>
+          </div>
+          <div class="card jade">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <p>Built around Singapore's access gap — PRs and EP/Dependent Pass holders receive no SkillsFuture subsidy</p>
+          </div>
+        </div>
+        <a class="srcbtn jade" href="https://utc.sg/learn.html" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Urban Turban Academy
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="try" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">05</span><span class="lbl">Try It<br>Live</span></div>
+      <div class="body" style="max-width:none;">
+        <div class="demo">
+          <div class="demoframe" id="kkframe">
+            <button class="kkload" id="kkload" type="button" aria-label="Load the Kopi Kaki live app">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+              <span class="kkname">Kopi Kaki</span>
+              <span class="kkcta">Tap to load the live app</span>
+            </button>
+          </div>
+          <div class="demoside">
+            <div class="demolabel"><i></i>Live app · running right here</div>
+            <h3 style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:var(--parchment);margin-bottom:14px;">Kopi Kaki</h3>
+            <p style="color:rgba(245,242,236,.85);margin-bottom:14px;">Order kopi like a local. Build your drink, decode the lingo, and get the exact phrase to say to the auntie or uncle at the stall.</p>
+            <p style="color:rgba(245,242,236,.7);font-size:15px;">Designed, built and shipped solo — a small demonstration of the argument underneath all of this: AI is most useful when it's local, playful and solves something a real person actually runs into.</p>
+            <a class="srcbtn jade" href="https://kopikaki.vercel.app/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Open full screen
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="record" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">06</span><span class="lbl">Teaching<br>Track Record</span></div>
+      <div class="body">
+        <div class="stats">
+          <div class="stat"><div class="n" data-to="8">0</div><div class="l">Sessions run</div></div>
+          <div class="stat"><div class="n" data-to="50" data-pre="~">0</div><div class="l">Students taught</div></div>
+          <div class="stat"><div class="n" data-to="4.8" data-dec="1" data-post="/5">0</div><div class="l">Avg. rating</div></div>
+          <div class="stat"><div class="n" data-to="30" data-pre="~" data-post="%">0</div><div class="l">Organic referral</div></div>
+        </div>
+        <p class="statnote">From <strong>Hire Your AI</strong>, the free live session series feeding UTA's paid bootcamp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel" class="rv">
+    <div class="row">
+      <div class="gutter"><span class="num">07</span><span class="lbl">The Panel</span></div>
+      <div class="body">
+        <div class="panelbox">
+          <h3>AI for SMEs: Building Your Essential AI Business Stack</h3>
+          <div class="pdetail">
+            <div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Day Two · Friday, 9 October 2026
+            </div>
+            <div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              2:00 PM · 45 minutes
+            </div>
+            <div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              *SCAPE, 2 Orchard Link
+            </div>
+            <div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7ee7c1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Four panellists · moderated
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:20px;">The session brings together founders and practitioners from different backgrounds around a common thread: using AI to build and introduce real innovations — and what that actually looks like in workplaces and industries, day to day, on a human level.</p>
+        <p style="margin-top:14px;">AICON 2026 is a two-day AI festival built around the theme <strong>AI for Everyone</strong>, drawing 5,000+ attendees across youth, families, mid-career professionals and seniors. Urban Turban Creatives joins as a festival partner.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fgrid">
+      <div>
+        <span class="fcta">Let's build this together</span>
+        <a href="mailto:ngh@utc.sg">ngh@utc.sg</a><br>
+        <a href="https://utc.sg" target="_blank" rel="noopener">utc.sg</a>
+      </div>
+      <div class="fmeta">
+        Urban Turban Creatives &amp; Urban Turban Academy<br>
+        Singapore · UEN 53350305A
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  // scroll progress thread
+  var thread = document.getElementById('thread');
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? window.scrollY / h : 0;
+    thread.style.transform = 'scaleY(' + p + ')';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  // animated stat counters
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function runCount(el){
+    var to = parseFloat(el.dataset.to),
+        dec = parseInt(el.dataset.dec || '0', 10),
+        pre = el.dataset.pre || '',
+        post = el.dataset.post || '';
+    if(reduce){ el.textContent = pre + to.toFixed(dec) + post; return; }
+    var start = null, dur = 1250;
+    function step(ts){
+      if(!start) start = ts;
+      var t = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = pre + (to * eased).toFixed(dec) + post;
+      if(t < 1) requestAnimationFrame(step);
+      else el.textContent = pre + to.toFixed(dec) + post;
+    }
+    requestAnimationFrame(step);
+  }
+  var sio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ runCount(e.target); sio.unobserve(e.target); }
+    });
+  }, {threshold:.5});
+  document.querySelectorAll('.stat .n').forEach(function(el){ sio.observe(el); });
+  // Kopi Kaki: load the live app on click (keeps the frame from ever
+  // rendering as an empty box in sandboxed previews, and saves the request
+  // until someone actually wants it)
+  var kkBtn = document.getElementById('kkload');
+  if(kkBtn){
+    kkBtn.addEventListener('click', function(){
+      var f = document.createElement('iframe');
+      f.src = 'https://kopikaki.vercel.app/';
+      f.title = 'Kopi Kaki — order kopi like a local';
+      document.getElementById('kkframe').innerHTML = '';
+      document.getElementById('kkframe').appendChild(f);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
